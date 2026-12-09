@@ -4,6 +4,25 @@ Self-hosted link-in-bio storefront for Indonesian creators. Buyers pay straight 
 
 This is the open-source edition of [pajang.my.id](https://pajang.my.id). It ships the features of the hosted free plan, without the product limit.
 
+[![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)](https://reactrouter.com)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers_·_D1_·_R2-F38020?logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/workers/)
+[![Drizzle ORM](https://img.shields.io/badge/Drizzle-ORM-C5F74F?logo=drizzle&logoColor=black)](https://orm.drizzle.team)
+[![Better Auth](https://img.shields.io/badge/Better_Auth-1-000000)](https://www.better-auth.com)
+[![MCP](https://img.shields.io/badge/MCP-server-6B4FBB)](https://modelcontextprotocol.io)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](./LICENSE)
+
+![A Pajang store on a phone: the store page, a product page, and the QRIS checkout with the unique-code amount](./docs/media/store.webp)
+
+| Dashboard | Store editor |
+|---|---|
+| ![Dashboard with 30-day revenue, paid orders, visits, conversion, best-selling products and most-clicked links](./docs/media/dashboard.webp) | ![Store editor with draggable blocks on the left and a live phone preview on the right](./docs/media/editor.webp) |
+
+Screenshots show the sample store from `npm run demo`.
+
+---
+
 ## Features
 
 - **Products**: digital files (with optional PDF watermark), online courses with progress and certificate, secret links, events with tickets and QR check-in, bookings by time slot, physical goods with stock and shipping, donations. Free products (Rp0) are delivered right away.

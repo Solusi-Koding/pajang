@@ -29,4 +29,4 @@ Pajang is licensed under the AGPL-3.0-or-later. By submitting a pull request you
 
 ## Reporting bugs
 
-Open an issue with steps to reproduce. For security issues, follow [SECURITY.md](./SECURITY.md).
+Use the **Bug report** template when opening an issue. For security issues, follow [SECURITY.md](./SECURITY.md).

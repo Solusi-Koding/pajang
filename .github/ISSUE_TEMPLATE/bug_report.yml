@@ -1,0 +1,48 @@
+name: Bug report
+description: Report something that does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the product page on ...
+        2. Check out with ...
+        3. See error ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Area
+      options:
+        - Store page / product page
+        - Checkout / QRIS / order page
+        - Dashboard
+        - Store editor (Tampilan)
+        - Email notifications
+        - MCP / AI integration
+        - Deploy / setup
+        - Other
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 13, Safari 18 / Android 14, Chrome 131
+  - type: input
+    id: version
+    attributes:
+      label: Pajang version or commit
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove QRIS payloads, API tokens, and buyer email addresses first.
